@@ -1,3 +1,7 @@
+# v2.38.4-sandstorm-24
+
+Upgrade to [ntfy v2.38.4](https://github.com/binwiederhier/ntfy/releases/tag/v2.38.4) (with Sandstorm changes on top). See [upstream releases](https://github.com/binwiederhier/ntfy/blob/main/docs/releases.md) for details since the last release. Only relevant change is updating dependencies. The rest don't apply to sntfy.
+
 # v2.38.1-sandstorm-23
 
 Upgrade to [ntfy v2.38.1](https://github.com/binwiederhier/ntfy/releases/tag/v2.38.1) (with Sandstorm changes on top). See [upstream releases](https://github.com/binwiederhier/ntfy/blob/main/docs/releases.md) for details since the last release. Includes security fixes.
