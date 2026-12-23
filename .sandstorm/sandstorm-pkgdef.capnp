@@ -19,9 +19,9 @@ const pkgdef :Spk.PackageDefinition = (
 
     appTitle = (defaultText = "sntfy"),
 
-    appVersion = 24,  # Increment this for every release.
+    appVersion = 25,  # Increment this for every release.
 
-    appMarketingVersion = (defaultText = "v2.38.4-sandstorm-24"),
+    appMarketingVersion = (defaultText = "v2.39.0-sandstorm-25"),
     # Human-readable representation of appVersion. Should match the way you
     # identify versions of your app in documentation and marketing.
 
